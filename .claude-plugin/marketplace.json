@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "manifestVersion": 1,
+  "name": "claude-discuss-kit",
+  "version": "0.2.0",
+  "displayName": "Claude Discuss Kit",
+  "description": "Multi-agent discussion kit for Claude Code. 27 personas x 4 critique modes, recommendation-first customization, optional Mem0 history.",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/DaeSeokSong/claude-discuss-kit",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DaeSeokSong/claude-discuss-kit.git"
+  },
+  "author": {
+    "name": "DaeSeok Song",
+    "url": "https://github.com/DaeSeokSong"
+  },
+  "keywords": [
+    "claude-code",
+    "multi-agent",
+    "discussion",
+    "personas",
+    "critique",
+    "team",
+    "agent-routing"
+  ],
+  "minClaudeCodeVersion": "2.0.0",
+  "components": {
+    "skills": [
+      "claude/skills/discuss/SKILL.md"
+    ],
+    "commands": [
+      "claude/commands/discuss.md"
+    ],
+    "agents": [
+      "claude/agents/researcher.md",
+      "claude/agents/planner.md",
+      "claude/agents/coder.md",
+      "claude/agents/qa.md",
+      "claude/agents/scout.md",
+      "claude/agents/searcher.md",
+      "claude/agents/designer.md",
+      "claude/agents/docs.md",
+      "claude/agents/gitops.md",
+      "claude/agents/INDEX.md"
+    ],
+    "rules": [
+      "claude/rules/agent-routing.md",
+      "claude/rules/agent-personas.md"
+    ],
+    "rulesLazy": [
+      "claude/rules-lazy/mem0-templates.md"
+    ]
+  },
+  "install": {
+    "script": "install.sh",
+    "uninstall": "uninstall.sh",
+    "test": "tests/smoke-test.sh"
+  },
+  "dependencies": {
+    "required": [
+      "claude-code>=2.0.0"
+    ],
+    "optional": [
+      "mcp:mem0",
+      "tmux"
+    ]
+  },
+  "status": "ready-0.2.0"
+}

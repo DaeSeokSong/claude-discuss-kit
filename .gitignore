@@ -1,0 +1,47 @@
+# macOS / Linux
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Editor / IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Local backups created by install.sh
+*.backup-*
+backup-*/
+
+# Local test artifacts
+tests/_tmp/
+tests/*.log
+
+# User-local overrides (do not commit private data)
+local/
+.local/
+*.local.md
+
+# Node / npm (in case examples or tooling adds them later)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Python (in case tooling adds it)
+__pycache__/
+*.pyc
+.venv/
+venv/
+.uv/
+
+# Generated docs / build artifacts
+build/
+dist/
+site/
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
